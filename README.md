@@ -54,24 +54,24 @@ regra usada para definir o fenômeno.
 .
 ├── README.md
 ├── TASK.md
+├── aulas/
+│   ├── Lab01/
+│   ├── Lab02/
+│   └── credit_data.csv
 ├── docs/
 │   ├── METODOLOGIA.md
 │   └── ROTEIRO_NOTEBOOK.md
 └── src/
-    └── Labs/
-        ├── Atividade_01_CRISP_DM.ipynb
-        ├── data/
-        │   ├── credit_data.csv
-        │   └── enso/
-        │       ├── README.md
-        │       └── raw/
-        ├── Lab01/
-        └── Lab02/
+    ├── Atividade_01_CRISP_DM.ipynb
+    └── data/
+        └── enso/
+            ├── README.md
+            └── raw/
 ```
 
-Os notebooks existentes em `Lab01` e `Lab02` são materiais de aula e foram
+Os notebooks existentes em `aulas/` (`Lab01` e `Lab02`) são materiais de aula e foram
 usados como referência. O notebook da fase inicial do projeto está disponível em
-`src/Labs/Atividade_01_CRISP_DM.ipynb`.
+`src/Atividade_01_CRISP_DM.ipynb`.
 
 ## Documentação
 
@@ -80,7 +80,7 @@ usados como referência. O notebook da fase inicial do projeto está disponível
   treinamento e avaliação.
 - [Roteiro do notebook](docs/ROTEIRO_NOTEBOOK.md): estrutura narrativa da
   atividade acadêmica.
-- [Catálogo dos dados](src/Labs/data/enso/README.md): arquivos, cobertura,
+- [Catálogo dos dados](src/data/enso/README.md): arquivos, cobertura,
   fontes oficiais e valores ausentes.
 
 ## Estado atual
@@ -92,8 +92,8 @@ usados como referência. O notebook da fase inicial do projeto está disponível
 - [x] Dados consolidados em uma tabela mensal (tratamento de sentinelas e ordenação).
 - [x] Análise exploratória realizada (estatísticas, ausentes, séries temporais e correlações).
 - [x] Notebook da Fase Inicial (CRISP-DM 1 e 2) estruturado e documentado.
-- [ ] Variável-alvo e horizontes gerados (Fase 3 – Preparação dos Dados).
-- [ ] Modelos treinados e comparados (Fase 4 e 5 – Modelagem e Avaliação).
+- [x] Variável-alvo e horizontes gerados (Fase 3 – Preparação dos Dados).
+- [x] Modelos treinados e comparados (Fase 4 e 5 – Modelagem e Avaliação).
 
 ## Fontes principais
 
