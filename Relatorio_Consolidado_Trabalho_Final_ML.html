@@ -263,6 +263,38 @@ hr {
     margin: 24px 0;
 }
 
+.math-formula {
+    background-color: #f8fafc;
+    border-left: 3px solid #2b5c8f;
+    padding: 10px 18px;
+    margin: 14px 0;
+    font-family: 'Cambria Math', 'STIX Two Math', 'Times New Roman', serif;
+    font-size: 11pt;
+    color: #1a202c;
+    border-radius: 0 4px 4px 0;
+    display: flex;
+    align-items: center;
+}
+
+.fraction {
+    display: inline-flex;
+    flex-direction: column;
+    vertical-align: middle;
+    text-align: center;
+    padding: 0 4px;
+    font-size: 0.9em;
+    line-height: 1.1;
+}
+
+.fraction-num {
+    border-bottom: 1px solid #2d3748;
+    padding-bottom: 2px;
+}
+
+.fraction-denom {
+    padding-top: 2px;
+}
+
     </style>
 </head>
 <body>
@@ -316,10 +348,10 @@ hr {
     <p>Comunicação científica estruturada segundo as normas da Sociedade Brasileira de Computação (SBC)</p>
 </div>
 <h1>Previsão de Início de Episódios de El Niño via Machine Learning: Uma Abordagem CRISP-DM com Indicadores Multivariados do Pacífico Equatorial</h1>
-<p><strong>Resumo.</strong> Este trabalho investiga a viabilidade de antecipar o início de episódios de El Niño — Oscilação Sul (ENSO) utilizando modelos de aprendizado de máquina supervisionado sob a metodologia CRISP-DM. A partir de 75 anos de séries temporais oficiais da NOAA (1951 a 2025), implementou-se a regra climatológica de detecção baseada no Relative Oceanic Niño Index (RONI \ge +0{,}5 °C por no mínimo cinco temporadas consecutivas), identificando 22 episódios históricos. Foram formuladas tarefas de classificação binária para horizontes de 1, 3, 6, 9 e 12 meses de antecedência. Avaliaram-se cinco algoritmos (Dummy Baseline, Regressão Logística, Gaussian Naive Bayes, Random Forest e HistGradientBoosting) em dois cenários controlados: Modelo 2 (histórico longo com variáveis de superfície e atmosféricas, 1951–2009) e Modelo 3 (enriquecido com convecção OLR e conteúdo de calor subsuperficial, 1979–2009). Em teste cego fora da amostra (2010 a 2025), o Modelo 3 superou o Modelo 2, demonstrando que a incorporação da dinâmica subsuperficial é mais determinante do que a extensão da série temporal. No horizonte operacional de 3 meses, o HistGradientBoosting obteve F1-Score de 0,400 e ROC-AUC de 0,810, enquanto a Regressão Logística alcançou Recall de 88,9%, confirmando a janela de 3 a 6 meses como o intervalo ótimo de previsibilidade antes da degradação causada pela barreira de primavera.</p>
+<p><strong>Resumo.</strong> Este trabalho investiga a viabilidade de antecipar o início de episódios de El Niño — Oscilação Sul (ENSO) utilizando modelos de aprendizado de máquina supervisionado sob a metodologia CRISP-DM. A partir de 75 anos de séries temporais oficiais da NOAA (1951 a 2025), implementou-se a regra climatológica de detecção baseada no Relative Oceanic Niño Index (RONI ≥ +0,5 °C por no mínimo cinco temporadas consecutivas), identificando 22 episódios históricos. Foram formuladas tarefas de classificação binária para horizontes de 1, 3, 6, 9 e 12 meses de antecedência. Avaliaram-se cinco algoritmos (Dummy Baseline, Regressão Logística, Gaussian Naive Bayes, Random Forest e HistGradientBoosting) em dois cenários controlados: Modelo 2 (histórico longo com variáveis de superfície e atmosféricas, 1951–2009) e Modelo 3 (enriquecido com convecção OLR e conteúdo de calor subsuperficial, 1979–2009). Em teste cego fora da amostra (2010 a 2025), o Modelo 3 superou o Modelo 2, demonstrando que a incorporação da dinâmica subsuperficial é mais determinante do que a extensão da série temporal. No horizonte operacional de 3 meses, o HistGradientBoosting obteve F1-Score de 0,400 e ROC-AUC de 0,810, enquanto a Regressão Logística alcançou Recall de 88,9%, confirmando a janela de 3 a 6 meses como o intervalo ótimo de previsibilidade antes da degradação causada pela barreira de primavera.</p>
 <p><strong>Palavras-chave:</strong> El Niño, Machine Learning, CRISP-DM, Séries Temporais Climáticas, Previsão Antecipada.</p>
 <hr/>
-<p><strong>Abstract.</strong> This study investigates the feasibility of predicting the onset of El Niño – Southern Oscillation (ENSO) episodes using supervised machine learning within the CRISP-DM framework. Using 75 years of official monthly time series from NOAA (1951–2025), we implemented the climatological detection criterion based on the Relative Oceanic Niño Index (RONI \ge +0.5 °C for at least five consecutive overlapping seasons), capturing 22 historical episodes. Binary classification targets were constructed for lead horizons of 1, 3, 6, 9, and 12 months. Five algorithms (Dummy Baseline, Logistic Regression, Gaussian Naive Bayes, Random Forest, and HistGradientBoosting) were evaluated across two controlled configurations: Model 2 (long historical record with sea surface temperature anomalies and SOI, 1951–2009) and Model 3 (enriched with OLR and equatorial upper-ocean heat content, 1979–2009). Evaluated on an out-of-sample holdout test set (2010–2025), Model 3 systematically outperformed Model 2, demonstrating that subsurface thermodynamic information outweighs decades of surface-only history. At the operational 3-month horizon, HistGradientBoosting achieved an F1-Score of 0.400 and a ROC-AUC of 0.810, while Logistic Regression reached 88.9% Recall, validating the 3-to-6-month window as the optimal predictability regime before spring barrier degradation.</p>
+<p><strong>Abstract.</strong> This study investigates the feasibility of predicting the onset of El Niño – Southern Oscillation (ENSO) episodes using supervised machine learning within the CRISP-DM framework. Using 75 years of official monthly time series from NOAA (1951–2025), we implemented the climatological detection criterion based on the Relative Oceanic Niño Index (RONI ≥ +0.5 °C for at least five consecutive overlapping seasons), capturing 22 historical episodes. Binary classification targets were constructed for lead horizons of 1, 3, 6, 9, and 12 months. Five algorithms (Dummy Baseline, Logistic Regression, Gaussian Naive Bayes, Random Forest, and HistGradientBoosting) were evaluated across two controlled configurations: Model 2 (long historical record with sea surface temperature anomalies and SOI, 1951–2009) and Model 3 (enriched with OLR and equatorial upper-ocean heat content, 1979–2009). Evaluated on an out-of-sample holdout test set (2010–2025), Model 3 systematically outperformed Model 2, demonstrating that subsurface thermodynamic information outweighs decades of surface-only history. At the operational 3-month horizon, HistGradientBoosting achieved an F1-Score of 0.400 and a ROC-AUC of 0.810, while Logistic Regression reached 88.9% Recall, validating the 3-to-6-month window as the optimal predictability regime before spring barrier degradation.</p>
 <p><strong>Keywords:</strong> El Niño, Machine Learning, CRISP-DM, Climate Time Series, Early Warning Systems.</p>
 <hr/>
 <h2>1. Introdução</h2>
@@ -359,25 +391,32 @@ hr {
 </ol>
 <p>Todos os sentinelas numéricos negativos (<code>-99.9</code>, <code>-999.9</code>, <code>-9999.0</code>) e meses não consolidados foram convertidos em <code>NaN</code>.</p>
 <h3>3.2 Rotulagem Formal de Início de Episódio (Onset Detection)</h3>
-<p>Um episódio de El Niño é formalmente caracterizado quando o índice RONI permanece igual ou superior a +0{,}5 °C durante pelo menos <strong>cinco temporadas consecutivas de três meses</strong> (ex.: DJF, JFM, FMA, MAM, AMJ).</p>
+<p>Um episódio de El Niño é formalmente caracterizado quando o índice RONI permanece igual ou superior a +0,5 °C durante pelo menos <strong>cinco temporadas consecutivas de três meses</strong> (ex.: DJF, JFM, FMA, MAM, AMJ).</p>
 <p>Para construir o alvo de início (<em>onset</em>):</p>
 <ul>
-<li>Identificaram-se sequências de anomalia sustentada com duração \ge 5 trimestres.</li>
+<li>Identificaram-se sequências de anomalia sustentada com duração ≥ 5 trimestres.</li>
 <li>Apenas a <strong>primeira temporada</strong> de cada sequência qualificada foi rotulada com 1 (<code>el_nino_onset = 1</code>).</li>
 <li>As temporadas subsequentes de um evento já estabelecido foram rotuladas com 0, impedindo que a continuidade do evento fosse confundida com um novo início.</li>
 <li>O algoritmo identificou com exatidão <strong>22 episódios históricos de El Niño</strong> entre 1951 e 2025, reproduzindo o catálogo histórico da NOAA.</li>
 </ul>
-<h3>3.3 Construção dos Alvos por Horizonte (h \in \{1, 3, 6, 9, 12\} meses)</h3>
-<p>Para cada mês t, a variável-alvo y_t^{(h)} foi definida como:</p>
-<p>y_t^{(h)} = \begin{cases} 1, & \text{se } \exists \, k \in (t, t + h] \text{ tal que } \text{onset}_k = 1 \\ 0, & \text{caso contrário} \end{cases}</p>
-<p>Os últimos h meses da base, cujo intervalo futuro não é completamente observável, foram preenchidos com <code>NaN</code> e removidos do respectivo experimento, eliminando falsos negativos artificiais. A proporção de classes positivas varia conforme o horizonte: 2,45% (1 mês), 7,36% (3 meses), 14,43% (6 meses), 21,55% (9 meses) e 28,72% (12 meses).</p>
+<h3>3.3 Construção dos Alvos por Horizonte (<em>h</em> ∈ {1, 3, 6, 9, 12} meses)</h3>
+<p>Para cada mês <em>t</em>, a variável-alvo <em>y</em><sub><em>t</em></sub><sup>(<em>h</em>)</sup> foi definida como:</p>
+<div class="math-formula">
+    <em>y</em><sub><em>t</em></sub><sup>(<em>h</em>)</sup> = 
+    <span style="font-size: 1.8em; vertical-align: middle; line-height: 1; margin: 0 6px;">{</span>
+    <span style="display: inline-block; vertical-align: middle; text-align: left; line-height: 1.6;">
+        <strong>1</strong>, se ∃ <em>k</em> ∈ (<em>t</em>, <em>t</em> + <em>h</em>] tal que <em>onset</em><sub><em>k</em></sub> = 1<br/>
+        <strong>0</strong>, caso contrário
+    </span>
+</div>
+<p>Os últimos <em>h</em> meses da base, cujo intervalo futuro não é completamente observável, foram preenchidos com <code>NaN</code> e removidos do respectivo experimento, eliminando falsos negativos artificiais. A proporção de classes positivas varia conforme o horizonte: 2,45% (1 mês), 7,36% (3 meses), 14,43% (6 meses), 21,55% (9 meses) e 28,72% (12 meses).</p>
 <h3>3.4 Engenharia de Atributos (Feature Engineering)</h3>
 <p>A partir das variáveis brutas de estado, extraíram-se atributos para capturar dinâmica e memória temporal sem vazamento de dados:</p>
 <ul>
-<li><strong>Defasagens temporais (<em>lags</em>)</strong>: x_{t-1}, x_{t-2}, x_{t-3}, x_{t-6};</li>
-<li><strong>Variações instantâneas (<em>deltas</em>)</strong>: \Delta_1 = x_t - x_{t-1} e \Delta_3 = x_t - x_{t-3};</li>
-<li><strong>Médias móveis retrospectivas</strong>: janela causal de 3 meses (\bar{x}_{t-2:t});</li>
-<li><strong>Sazonalidade cíclica</strong>: \sin(2\pi m / 12) e \cos(2\pi m / 12), onde m é o mês do ano.</li>
+<li><strong>Defasagens temporais (<em>lags</em>)</strong>: <em>x</em><sub><em>t</em>−1</sub>, <em>x</em><sub><em>t</em>−2</sub>, <em>x</em><sub><em>t</em>−3</sub>, <em>x</em><sub><em>t</em>−6</sub>;</li>
+<li><strong>Variações instantâneas (<em>deltas</em>)</strong>: Δ<sub>1</sub> = <em>x</em><sub><em>t</em></sub> − <em>x</em><sub><em>t</em>−1</sub> e Δ<sub>3</sub> = <em>x</em><sub><em>t</em></sub> − <em>x</em><sub><em>t</em>−3</sub>;</li>
+<li><strong>Médias móveis retrospectivas</strong>: janela causal de 3 meses (<em>x̄</em><sub><em>t</em>−2:<em>t</em></sub>);</li>
+<li><strong>Sazonalidade cíclica</strong>: sen(2π<em>m</em> / 12) e cos(2π<em>m</em> / 12), onde <em>m</em> é o mês do ano.</li>
 </ul>
 <p>Para o <strong>Modelo 2</strong> foram geradas 42 variáveis preditoras; para o <strong>Modelo 3</strong>, 58 preditores.</p>
 <h3>3.5 Particionamento Temporal Cronológico (Out-of-Sample)</h3>
@@ -392,12 +431,12 @@ hr {
 <p>Foram implementados cinco algoritmos representativos de diferentes paradigmas de aprendizado:</p>
 <ol>
 <li><strong>Dummy Baseline</strong>: classificador ingênuo da classe mais frequente;</li>
-<li><strong>Regressão Logística</strong>: modelo linear com regularização L_2 e ponderação de classes (<code>class_weight='balanced'</code>);</li>
+<li><strong>Regressão Logística</strong>: modelo linear com regularização <em>L</em><sub>2</sub> e ponderação de classes (<code>class_weight='balanced'</code>);</li>
 <li><strong>Gaussian Naive Bayes</strong>: classificador probabilístico bayesiano;</li>
 <li><strong>Random Forest Classifier</strong>: ensemble não-linear com 100 estimadores, profundidade máxima de 4 e rebalanceamento de classes;</li>
 <li><strong>HistGradientBoostingClassifier</strong>: algoritmo moderno de Gradient Boosting baseado em histogramas com suporte nativo a dados com assimetria e valores faltantes.</li>
 </ol>
-<p>Diante do severo desbalanceamento de classes, a acurácia clássica é comprovadamente falha. A avaliação pautou-se em <strong>Precisão, Recall (Sensibilidade), F1-Score, Balanced Accuracy</strong> (\frac{\text{Sensibilidade} + \text{Especificidade}}{2}) e <strong>Área sob a Curva ROC (ROC-AUC)</strong>.</p>
+<p>Diante do severo desbalanceamento de classes, a acurácia clássica é comprovadamente falha. A avaliação pautou-se em <strong>Precisão, Recall (Sensibilidade), F1-Score, Balanced Accuracy</strong> (<span class="fraction"><span class="fraction-num">Sensibilidade + Especificidade</span><span class="fraction-denom">2</span></span>) e <strong>Área sob a Curva ROC (ROC-AUC)</strong>.</p>
 <hr/>
 <h2>5. Resultados e Discussão</h2>
 <h3>5.1 Desempenho Comparativo no Teste Fora da Amostra (2010–2025)</h3>
@@ -696,7 +735,7 @@ hr {
 </ul>
 <blockquote><em>"Com base exclusivamente nas condições conhecidas em um determinado mês, ocorrerá o início de um episódio de El Niño dentro de um horizonte futuro definido?"</em></blockquote>
 <ul>
-<li><strong>Tipo de Aprendizado:</strong> Aprendizado Supervisionado — <strong>Classificação Binária</strong> (y \in \{0, 1\}).</li>
+<li><strong>Tipo de Aprendizado:</strong> Aprendizado Supervisionado — <strong>Classificação Binária</strong> (<em>y</em> ∈ {0, 1}).</li>
 <li><strong>Horizontes Avaliados:</strong> <strong>1, 3, 6, 9 e 12 meses</strong> de antecedência.</li>
 <li><strong>Desafio Técnico:</strong> Desbalanceamento severo de classes (eventos de início ocorrem em apenas 2,5% a 7,4% dos meses).</li>
 </ul>
@@ -724,13 +763,13 @@ hr {
 <h3>📌 Conteúdo Visual do Slide</h3>
 <ul>
 <li><strong>Rotulagem Oficial pelo RONI:</strong></li>
-<li>Regra NOAA: anomalia \ge +0{,}5 °C mantida por pelo menos 5 trimestres consecutivos;</li>
+<li>Regra NOAA: anomalia ≥ +0,5 °C mantida por pelo menos 5 trimestres consecutivos;</li>
 <li>Marcação estrita apenas do <strong>primeiro mês de deflagração</strong> (22 episódios históricos detectados com exatidão).</li>
 <li><strong>Engenharia de Features:</strong></li>
 <li>Memória temporal (<em>Lags</em> de 1, 2, 3 e 6 meses);</li>
-<li>Variação instantânea (\Delta_1 e \Delta_3);</li>
+<li>Variação instantânea (Δ<sub>1</sub> e Δ<sub>3</sub>);</li>
 <li>Médias móveis retrospectivas de 3 meses;</li>
-<li>Decomposição sazonal (\sin e \cos do mês).</li>
+<li>Decomposição sazonal (sen e cos do mês).</li>
 <li><strong>Particionamento Temporal Rígido:</strong></li>
 <li>Treino: 1951/1979 até 2009.</li>
 <li>Teste Cego Fora da Amostra: 2010 a 2025 (16 anos nunca vistos).</li>
