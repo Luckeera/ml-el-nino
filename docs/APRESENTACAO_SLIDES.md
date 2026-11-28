@@ -2,6 +2,7 @@
 
 **Projeto:** Previsão de Início de Episódios de El Niño via Machine Learning (CRISP-DM)
 **Tempo planejado:** 9:30 (limite da professora: 10:00)
+**Arquivo dos slides:** [`apresentacao/Apresentacao_El_Nino.pptx`](../apresentacao/Apresentacao_El_Nino.pptx) (PDF ao lado). As falas completas estão nas notas do apresentador de cada slide.
 **Falas completas e guias de estudo:** pasta [`apresentacao/`](../apresentacao/) (`FALAS_APRESENTACAO.md` e `guias/`).
 
 Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `apresentacao/FALAS_APRESENTACAO.md`, para existir uma única versão do roteiro.
@@ -13,8 +14,8 @@ Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `a
 | 1 | Lucas | 1 e 2 | 0:00 | 1:45 |
 | 2 | Cássio | 3 | 1:45 | 2:00 |
 | 3 | Caio | 4 | 3:45 | 2:00 |
-| 4 | Eden | 5 e primeira metade do 6 | 5:45 | 2:00 |
-| 5 | Beatriz | segunda metade do 6 e 7 | 7:45 | 1:45 |
+| 4 | Eden | 5 e 6 | 5:45 | 2:00 |
+| 5 | Beatriz | 7 e 8 | 7:45 | 1:45 |
 
 ---
 
@@ -48,8 +49,21 @@ Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `a
 * **3 configurações de dados:** Modelo 2 (1951), **Modelo 2 comum (1979)**, que serve de controle, e Modelo 3 (1979).
 * **Pergunta:** mais anos ou mais variáveis?
 
-## Slide 6 — Resultados (Eden e Beatriz)
-**Teste cego 2010–2025, horizonte de 3 meses (Modelo 3):**
+## Slide 6 — Resultados 1: efeito dos dados (Eden)
+* **Título:** Os anos extras não ajudaram; OLR e calor deram ganho modesto.
+* **Destaque:** acurácia do Dummy 95,2%, com Recall 0 e F1 0.
+* **Gráfico:** ROC-AUC a 3 meses por algoritmo, em três configurações (0,5 = acaso):
+
+| Algoritmo | Modelo 2 (1951) | Modelo 2 comum (1979) | Modelo 3 (1979) |
+| :--- | :---: | :---: | :---: |
+| HistGradientBoosting | 0,672 | 0,736 | 0,810 |
+| Random Forest | 0,635 | 0,773 | 0,799 |
+| Naive Bayes | 0,515 | 0,664 | 0,706 |
+| Regressão Logística | 0,801 | 0,848 | 0,817 |
+
+* **F1 do HistGradientBoosting:** 0,174 (Modelo 2), 0,286 (Modelo 2 comum), 0,400 (Modelo 3).
+
+**Teste cego 2010–2025, 3 meses, Modelo 3 (para consulta):**
 
 | Algoritmo | Acurácia | Precisão | Recall | F1 | Acur. balanceada | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,22 +73,16 @@ Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `a
 | Random Forest | 0,815 | 0,158 | 0,667 | 0,255 | 0,744 | 0,799 |
 | HistGradientBoosting | 0,921 | **0,312** | 0,556 | **0,400** | 0,747 | 0,810 |
 
-**Efeito dos dados (HistGradientBoosting, 3 meses):**
+## Slide 7 — Resultados 2: alarmes falsos e antecedência (Beatriz)
+* **Título:** Regressão Logística não perde eventos; HistGradientBoosting alarma menos.
+* **Matrizes de confusão (3 meses):** Regressão Logística [[123, 57], [1, 8]]; HistGradientBoosting [[169, 11], [4, 5]].
+* **Gráfico:** ROC-AUC por horizonte (Regressão Logística 0,94; 0,82; 0,72; 0,62; 0,57. HistGradientBoosting 0,69; 0,81; 0,70; 0,72; 0,67).
+* **Ressalva:** os 9 meses positivos são só 3 episódios (2015, 2018, 2023).
+* **Importância (Random Forest):** médias de Niño 4 e Niño 3.4 lideram; calor defasado em 6 meses é o 8º.
 
-| Configuração | F1 | ROC-AUC |
-| :--- | :---: | :---: |
-| Modelo 2 (1951) | 0,174 | 0,672 |
-| Modelo 2 comum (1979) | 0,286 | 0,736 |
-| Modelo 3 (1979) | 0,400 | 0,810 |
-
-**Matrizes de confusão (3 meses):** Regressão Logística 8 acertos e 57 alarmes falsos; HistGradientBoosting 5 acertos e 11 alarmes falsos (de 9 meses positivos).
-
-**Ressalva:** os 9 meses positivos são só 3 episódios (2015, 2018, 2023).
-
-## Slide 7 — Conclusão e proposta (Beatriz)
+## Slide 8 — Conclusão e proposta (Beatriz)
 * **Resposta:** sim, é possível prever o início de El Niño com 3 a 6 meses de antecedência, acima do acaso (ROC-AUC de 0,70 a 0,82), com muitos alarmes falsos.
-* **Dados:** anos extras de superfície não ajudaram; OLR e calor deram ganho modesto, só a 3 meses e nos modelos não lineares.
-* **Proposta:** alerta em duas camadas: Regressão Logística (prontidão, Recall 88,9%) e HistGradientBoosting (confirmação, menos alarmes falsos).
+* **Proposta:** alerta em duas camadas: Regressão Logística (prontidão, Recall 88,9%) e HistGradientBoosting (confirmação, 11 alarmes falsos).
 * **Limitações:** 3 episódios no teste, sem ajuste de hiperparâmetros, médias regionais.
 * **Próximos passos:** calibrar probabilidades; campos espaciais de temperatura do mar.
 

@@ -695,10 +695,11 @@ hr {
 <div class="page-break"></div>
 <div class="part-header">
     <h1>Parte II — Conteúdo dos Slides e Divisão da Apresentação</h1>
-    <p>O texto falado e os guias de estudo de cada integrante estão na pasta apresentacao/</p>
+    <p>Arquivo dos slides, falas e guias de estudo: pasta apresentacao/</p>
 </div>
 <p><strong>Projeto:</strong> Previsão de Início de Episódios de El Niño via Machine Learning (CRISP-DM)
 <strong>Tempo planejado:</strong> 9:30 (limite da professora: 10:00)
+<strong>Arquivo dos slides:</strong> <a href="../apresentacao/Apresentacao_El_Nino.pptx"><code>apresentacao/Apresentacao_El_Nino.pptx</code></a> (PDF ao lado). As falas completas estão nas notas do apresentador de cada slide.
 <strong>Falas completas e guias de estudo:</strong> pasta <a href="../apresentacao/"><code>apresentacao/</code></a> (<code>FALAS_APRESENTACAO.md</code> e <code>guias/</code>).</p>
 <p>Este arquivo descreve <strong>o que aparece em cada slide</strong>. O texto falado fica em <code>apresentacao/FALAS_APRESENTACAO.md</code>, para existir uma única versão do roteiro.</p>
 <h2>Divisão de falas e tempo</h2>
@@ -737,14 +738,14 @@ hr {
 <tr>
 <td style="text-align: center;">4</td>
 <td style="text-align: left;">Eden</td>
-<td style="text-align: left;">5 e primeira metade do 6</td>
+<td style="text-align: left;">5 e 6</td>
 <td style="text-align: center;">5:45</td>
 <td style="text-align: center;">2:00</td>
 </tr>
 <tr>
 <td style="text-align: center;">5</td>
 <td style="text-align: left;">Beatriz</td>
-<td style="text-align: left;">segunda metade do 6 e 7</td>
+<td style="text-align: left;">7 e 8</td>
 <td style="text-align: center;">7:45</td>
 <td style="text-align: center;">1:45</td>
 </tr>
@@ -786,8 +787,52 @@ hr {
 <li><strong>3 configurações de dados:</strong> Modelo 2 (1951), <strong>Modelo 2 comum (1979)</strong>, que serve de controle, e Modelo 3 (1979).</li>
 <li><strong>Pergunta:</strong> mais anos ou mais variáveis?</li>
 </ul>
-<h2>Slide 6 — Resultados (Eden e Beatriz)</h2>
-<p><strong>Teste cego 2010–2025, horizonte de 3 meses (Modelo 3):</strong></p>
+<h2>Slide 6 — Resultados 1: efeito dos dados (Eden)</h2>
+<ul>
+<li><strong>Título:</strong> Os anos extras não ajudaram; OLR e calor deram ganho modesto.</li>
+<li><strong>Destaque:</strong> acurácia do Dummy 95,2%, com Recall 0 e F1 0.</li>
+<li><strong>Gráfico:</strong> ROC-AUC a 3 meses por algoritmo, em três configurações (0,5 = acaso):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Algoritmo</th>
+<th style="text-align: center;">Modelo 2 (1951)</th>
+<th style="text-align: center;">Modelo 2 comum (1979)</th>
+<th style="text-align: center;">Modelo 3 (1979)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">HistGradientBoosting</td>
+<td style="text-align: center;">0,672</td>
+<td style="text-align: center;">0,736</td>
+<td style="text-align: center;">0,810</td>
+</tr>
+<tr>
+<td style="text-align: left;">Random Forest</td>
+<td style="text-align: center;">0,635</td>
+<td style="text-align: center;">0,773</td>
+<td style="text-align: center;">0,799</td>
+</tr>
+<tr>
+<td style="text-align: left;">Naive Bayes</td>
+<td style="text-align: center;">0,515</td>
+<td style="text-align: center;">0,664</td>
+<td style="text-align: center;">0,706</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regressão Logística</td>
+<td style="text-align: center;">0,801</td>
+<td style="text-align: center;">0,848</td>
+<td style="text-align: center;">0,817</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>F1 do HistGradientBoosting:</strong> 0,174 (Modelo 2), 0,286 (Modelo 2 comum), 0,400 (Modelo 3).</li>
+</ul>
+<p><strong>Teste cego 2010–2025, 3 meses, Modelo 3 (para consulta):</strong></p>
 <table>
 <thead>
 <tr>
@@ -848,40 +893,18 @@ hr {
 </tr>
 </tbody>
 </table>
-<p><strong>Efeito dos dados (HistGradientBoosting, 3 meses):</strong></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Configuração</th>
-<th style="text-align: center;">F1</th>
-<th style="text-align: center;">ROC-AUC</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">Modelo 2 (1951)</td>
-<td style="text-align: center;">0,174</td>
-<td style="text-align: center;">0,672</td>
-</tr>
-<tr>
-<td style="text-align: left;">Modelo 2 comum (1979)</td>
-<td style="text-align: center;">0,286</td>
-<td style="text-align: center;">0,736</td>
-</tr>
-<tr>
-<td style="text-align: left;">Modelo 3 (1979)</td>
-<td style="text-align: center;">0,400</td>
-<td style="text-align: center;">0,810</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Matrizes de confusão (3 meses):</strong> Regressão Logística 8 acertos e 57 alarmes falsos; HistGradientBoosting 5 acertos e 11 alarmes falsos (de 9 meses positivos).</p>
-<p><strong>Ressalva:</strong> os 9 meses positivos são só 3 episódios (2015, 2018, 2023).</p>
-<h2>Slide 7 — Conclusão e proposta (Beatriz)</h2>
+<h2>Slide 7 — Resultados 2: alarmes falsos e antecedência (Beatriz)</h2>
+<ul>
+<li><strong>Título:</strong> Regressão Logística não perde eventos; HistGradientBoosting alarma menos.</li>
+<li><strong>Matrizes de confusão (3 meses):</strong> Regressão Logística [[123, 57], [1, 8]]; HistGradientBoosting [[169, 11], [4, 5]].</li>
+<li><strong>Gráfico:</strong> ROC-AUC por horizonte (Regressão Logística 0,94; 0,82; 0,72; 0,62; 0,57. HistGradientBoosting 0,69; 0,81; 0,70; 0,72; 0,67).</li>
+<li><strong>Ressalva:</strong> os 9 meses positivos são só 3 episódios (2015, 2018, 2023).</li>
+<li><strong>Importância (Random Forest):</strong> médias de Niño 4 e Niño 3.4 lideram; calor defasado em 6 meses é o 8º.</li>
+</ul>
+<h2>Slide 8 — Conclusão e proposta (Beatriz)</h2>
 <ul>
 <li><strong>Resposta:</strong> sim, é possível prever o início de El Niño com 3 a 6 meses de antecedência, acima do acaso (ROC-AUC de 0,70 a 0,82), com muitos alarmes falsos.</li>
-<li><strong>Dados:</strong> anos extras de superfície não ajudaram; OLR e calor deram ganho modesto, só a 3 meses e nos modelos não lineares.</li>
-<li><strong>Proposta:</strong> alerta em duas camadas: Regressão Logística (prontidão, Recall 88,9%) e HistGradientBoosting (confirmação, menos alarmes falsos).</li>
+<li><strong>Proposta:</strong> alerta em duas camadas: Regressão Logística (prontidão, Recall 88,9%) e HistGradientBoosting (confirmação, 11 alarmes falsos).</li>
 <li><strong>Limitações:</strong> 3 episódios no teste, sem ajuste de hiperparâmetros, médias regionais.</li>
 <li><strong>Próximos passos:</strong> calibrar probabilidades; campos espaciais de temperatura do mar.</li>
 </ul>

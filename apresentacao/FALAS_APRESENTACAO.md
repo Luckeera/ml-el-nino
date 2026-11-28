@@ -9,8 +9,8 @@ Os guias de estudo em PDF (`apresentacao/guias/`) explicam cada parágrafo e cad
 | 1 | Lucas | Abertura, contexto e definição do problema | Slides 1 e 2 | 0:00 | 1:45 |
 | 2 | Cássio | Entendimento dos dados (CRISP-DM fase 2) | Slide 3 | 1:45 | 2:00 |
 | 3 | Caio | Preparação dos dados (CRISP-DM fase 3) | Slide 4 | 3:45 | 2:00 |
-| 4 | Eden | Modelagem e resultados, parte 1 (CRISP-DM fases 4 e 5) | Slide 5 e primeira metade do slide 6 | 5:45 | 2:00 |
-| 5 | Beatriz | Resultados, parte 2, conclusão e proposta | Segunda metade do slide 6 e slide 7 | 7:45 | 1:45 |
+| 4 | Eden | Modelagem e resultados, parte 1 (CRISP-DM fases 4 e 5) | Slides 5 e 6 | 5:45 | 2:00 |
+| 5 | Beatriz | Resultados, parte 2, conclusão e proposta | Slides 7 e 8 | 7:45 | 1:45 |
 
 ---
 
@@ -64,7 +64,7 @@ Por fim, o ponto mais crítico: a divisão entre treino e teste. Não embaralham
 
 ## Parte 4 — Eden: Modelagem e resultados, parte 1 (CRISP-DM fases 4 e 5)
 
-**Slide 5 e primeira metade do slide 6 · entra aos 5:45 · 2:00 · ≈ 286 palavras**
+**Slides 5 e 6 · entra aos 5:45 · 2:00 · ≈ 286 palavras**
 
 Obrigada, Caio. Eu vou apresentar a modelagem e a primeira parte dos resultados.
 
@@ -80,7 +80,7 @@ Com o HistGradientBoosting a 3 meses, o Modelo 2 de 1951 teve F1 de 0,174 e AUC 
 
 ## Parte 5 — Beatriz: Resultados, parte 2, conclusão e proposta
 
-**Segunda metade do slide 6 e slide 7 · entra aos 7:45 · 1:45 · ≈ 250 palavras**
+**Slides 7 e 8 · entra aos 7:45 · 1:45 · ≈ 250 palavras**
 
 Obrigada, Eden. Vou completar os resultados e fechar a apresentação.
 
