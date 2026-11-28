@@ -22,3 +22,6 @@ build/
 .vscode/
 *.swp
 *~
+
+# Materiais da professora (inclui planilha de notas da turma): nunca publicar
+aulas/idk/
