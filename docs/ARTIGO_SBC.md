@@ -1,12 +1,12 @@
 # Previsão de Início de Episódios de El Niño via Machine Learning: Uma Abordagem CRISP-DM com Indicadores Multivariados do Pacífico Equatorial
 
-**Resumo.** Este trabalho investiga a viabilidade de antecipar o início de episódios de El Niño — Oscilação Sul (ENSO) utilizando modelos de aprendizado de máquina supervisionado sob a metodologia CRISP-DM. A partir de 75 anos de séries temporais oficiais da NOAA (1951 a 2025), implementou-se a regra climatológica de detecção baseada no Relative Oceanic Niño Index (RONI $\ge +0{,}5$ °C por no mínimo cinco temporadas consecutivas), identificando 22 episódios históricos. Foram formuladas tarefas de classificação binária para horizontes de 1, 3, 6, 9 e 12 meses de antecedência. Avaliaram-se cinco algoritmos (Dummy Baseline, Regressão Logística, Gaussian Naive Bayes, Random Forest e HistGradientBoosting) em dois cenários controlados: Modelo 2 (histórico longo com variáveis de superfície e atmosféricas, 1951–2009) e Modelo 3 (enriquecido com convecção OLR e conteúdo de calor subsuperficial, 1979–2009). Em teste cego fora da amostra (2010 a 2025), o Modelo 3 superou o Modelo 2, demonstrando que a incorporação da dinâmica subsuperficial é mais determinante do que a extensão da série temporal. No horizonte operacional de 3 meses, o HistGradientBoosting obteve F1-Score de 0,400 e ROC-AUC de 0,810, enquanto a Regressão Logística alcançou Recall de 88,9%, confirmando a janela de 3 a 6 meses como o intervalo ótimo de previsibilidade antes da degradação causada pela barreira de primavera.
+**Resumo.** Este trabalho investiga a viabilidade de antecipar o início de episódios de El Niño — Oscilação Sul (ENSO) utilizando modelos de aprendizado de máquina supervisionado sob a metodologia CRISP-DM. A partir de 75 anos de séries temporais oficiais da NOAA (1951 a 2025), implementou-se a regra climatológica de detecção baseada no Relative Oceanic Niño Index (RONI $\ge +0{,}5$ °C por no mínimo cinco temporadas consecutivas), identificando 22 episódios históricos. Foram formuladas tarefas de classificação binária para horizontes de 1, 3, 6, 9 e 12 meses de antecedência. Avaliaram-se cinco algoritmos (Dummy Baseline, Regressão Logística, Gaussian Naive Bayes, Random Forest e HistGradientBoosting) em dois cenários controlados: Modelo 2 (histórico longo com variáveis de superfície e atmosféricas, 1951–2009) e Modelo 3 (enriquecido com convecção OLR e conteúdo de calor subsuperficial, 1979–2009). Em teste cego fora da amostra (2010 a 2025), a 3 meses de antecedência, o HistGradientBoosting obteve F1-Score de 0,400 e ROC-AUC de 0,810 no Modelo 3, enquanto a Regressão Logística alcançou Recall de 88,9%, ao custo de muitos alarmes falsos. Um experimento de controle (Modelo 2 treinado no mesmo período do Modelo 3) mostrou que os anos adicionais de dados de superfície não melhoraram o desempenho e que OLR e calor subsuperficial trouxeram um ganho modesto, restrito a 3 meses e aos modelos não lineares. O desempenho piora em horizontes maiores, o que é consistente com a barreira de primavera, e a faixa de 3 a 6 meses oferece o melhor equilíbrio entre antecedência e acerto. As conclusões se apoiam em apenas três episódios no período de teste.
 
 **Palavras-chave:** El Niño, Machine Learning, CRISP-DM, Séries Temporais Climáticas, Previsão Antecipada.
 
 ---
 
-**Abstract.** This study investigates the feasibility of predicting the onset of El Niño – Southern Oscillation (ENSO) episodes using supervised machine learning within the CRISP-DM framework. Using 75 years of official monthly time series from NOAA (1951–2025), we implemented the climatological detection criterion based on the Relative Oceanic Niño Index (RONI $\ge +0.5$ °C for at least five consecutive overlapping seasons), capturing 22 historical episodes. Binary classification targets were constructed for lead horizons of 1, 3, 6, 9, and 12 months. Five algorithms (Dummy Baseline, Logistic Regression, Gaussian Naive Bayes, Random Forest, and HistGradientBoosting) were evaluated across two controlled configurations: Model 2 (long historical record with sea surface temperature anomalies and SOI, 1951–2009) and Model 3 (enriched with OLR and equatorial upper-ocean heat content, 1979–2009). Evaluated on an out-of-sample holdout test set (2010–2025), Model 3 systematically outperformed Model 2, demonstrating that subsurface thermodynamic information outweighs decades of surface-only history. At the operational 3-month horizon, HistGradientBoosting achieved an F1-Score of 0.400 and a ROC-AUC of 0.810, while Logistic Regression reached 88.9% Recall, validating the 3-to-6-month window as the optimal predictability regime before spring barrier degradation.
+**Abstract.** This study investigates the feasibility of predicting the onset of El Niño – Southern Oscillation (ENSO) episodes using supervised machine learning within the CRISP-DM framework. Using 75 years of official monthly time series from NOAA (1951–2025), we implemented the climatological detection criterion based on the Relative Oceanic Niño Index (RONI $\ge +0.5$ °C for at least five consecutive overlapping seasons), capturing 22 historical episodes. Binary classification targets were constructed for lead horizons of 1, 3, 6, 9, and 12 months. Five algorithms (Dummy Baseline, Logistic Regression, Gaussian Naive Bayes, Random Forest, and HistGradientBoosting) were evaluated across two controlled configurations: Model 2 (long historical record with sea surface temperature anomalies and SOI, 1951–2009) and Model 3 (enriched with OLR and equatorial upper-ocean heat content, 1979–2009). Evaluated on an out-of-sample holdout test set (2010–2025) at a 3-month lead, HistGradientBoosting on Model 3 achieved an F1-Score of 0.400 and a ROC-AUC of 0.810, while Logistic Regression reached 88.9% Recall at the cost of many false alarms. A control experiment (Model 2 trained over the same period as Model 3) showed that the extra decades of surface-only data did not improve performance, and that OLR and heat content brought a modest gain restricted to the 3-month lead and to non-linear models. Performance degrades at longer leads, consistent with the spring barrier, and the 3-to-6-month range offers the best trade-off between lead time and accuracy. Conclusions rest on only three onset events in the test period.
 
 **Keywords:** El Niño, Machine Learning, CRISP-DM, Climate Time Series, Early Warning Systems.
 
@@ -97,6 +97,9 @@ Para respeitar estritamente a causalidade física e impedir vazamento do futuro 
 
 Todos os transformadores (imputação pela mediana e padronização por Z-score) foram ajustados exclusivamente no conjunto de treinamento.
 
+### 3.6 Experimento de Controle (Modelo 2 comum)
+Como o Modelo 2 e o Modelo 3 diferem tanto nas variáveis quanto no período de treinamento, foi incluído o **Modelo 2 comum**: as mesmas variáveis do Modelo 2, treinadas no mesmo período do Modelo 3 (1979–2009). A comparação Modelo 2 → Modelo 2 comum isola o efeito de retirar os anos antigos; a comparação Modelo 2 comum → Modelo 3 isola o efeito de OLR e calor subsuperficial.
+
 ---
 
 ## 4. Configuração dos Modelos e Métricas
@@ -139,34 +142,45 @@ A Tabela 1 sintetiza o desempenho dos algoritmos para o horizonte de 3 meses (an
 1. **A Falácia da Acurácia no Dummy Baseline**:
    O modelo Dummy atingiu acurácia de 95,2% no horizonte de 3 meses. Contudo, seu Recall, F1 e capacidade preditiva são rigorosamente nulos (ROC-AUC = 0,500). Isso comprova empiricamente a necessidade de métricas balanceadas em eventos climáticos raros.
 
-2. **Impacto Decisivo da Física Subsuperficial (Modelo 3 vs. Modelo 2)**:
-   A inclusão de OLR e Conteúdo de Calor Subsuperficial no Modelo 3 gerou um salto expressivo de desempenho frente ao Modelo 2:
-   * No **HistGradientBoosting** a 3 meses, o F1-Score elevou-se de **0,174 para 0,400** (+129,8% de ganho relativo), a precisão aumentou de 14,3% para 31,2% e o ROC-AUC saltou de 0,672 para 0,810.
-   * Na **Random Forest**, o ROC-AUC progrediu de 0,635 para 0,799.
-   * **Conclusão Metodológica**: 31 anos de treinamento contendo informações da termoclina e convecção superam expressivamente 60 anos de dados baseados apenas na superfície e pressão atmosférica.
+2. **Modelo 3 versus Modelo 2 e o experimento de controle**:
+   Com o HistGradientBoosting a 3 meses, o F1-Score vai de 0,174 (Modelo 2) para 0,400 (Modelo 3) e o ROC-AUC de 0,672 para 0,810. Essa comparação mistura dois efeitos, e o controle (Modelo 2 comum) os separa. O ROC-AUC a 3 meses, por modelo:
+
+   | Algoritmo | M2 (1951) | M2 comum (1979) | M3 (1979) |
+   | :--- | :---: | :---: | :---: |
+   | HistGradientBoosting | 0,672 | 0,736 | 0,810 |
+   | Random Forest | 0,635 | 0,773 | 0,799 |
+   | Gaussian Naive Bayes | 0,515 | 0,664 | 0,706 |
+   | Regressão Logística | 0,801 | 0,848 | 0,817 |
+
+   * **Os anos antigos não ajudaram.** Treinar só a partir de 1979 melhorou todos os algoritmos, de M2 (1951) para M2 comum (1979). Uma explicação plausível, não testada, é a diferença de qualidade dos dados anteriores à era dos satélites.
+   * **OLR e calor deram um ganho modesto.** De M2 comum para M3, o ROC-AUC sobe 0,074 (HistGradientBoosting), 0,026 (Random Forest) e 0,042 (Naive Bayes), mas cai 0,031 na Regressão Logística. A 6 meses não há ganho claro (HistGradientBoosting: 0,699 para 0,696).
+   * Em 9 e 12 meses o Modelo 2 de 1951 foi melhor que o Modelo 3 (ex.: HistGradientBoosting a 12 meses, F1 0,495 contra 0,378).
 
 3. **Especialização dos Algoritmos**:
    * **Regressão Logística como Sistema de Alerta Máximo**: Com ponderação de classes, a Regressão Logística atingiu **88,9% de Recall a 3 meses** (capturou 8 de 9 episódios reais no conjunto de teste cego) e **83,3% a 6 meses**. É o modelo ideal para defesa civil e gestão de risco onde o custo de não prever um evento (falso negativo) é crítico.
    * **HistGradientBoosting como Previsor Equilibrado**: Demonstrou a maior precisão (31,2%) e acurácia balanceada sólida (74,7%), minimizando alarmes falsos operacionais.
 
-4. **Degradação Temporal e a Janela Ótima de Previsão**:
-   A análise através dos cinco horizontes temporais demonstrou que a previsibilidade atinge seu platô ideal entre **3 e 6 meses**. A partir de 9 e 12 meses, observa-se uma degradação generalizada do poder discriminatório (F1 cai de 0,40 para ~0,30 e ROC-AUC decai para menos de 0,68), refletindo a descorrelação estocástica e a barreira sazonal de primavera.
+4. **Degradação com a Antecedência**:
+   Na Regressão Logística, o ROC-AUC cai continuamente com o horizonte (0,94 em 1 mês; 0,82; 0,72; 0,62; 0,57 em 12 meses). Nos demais algoritmos o comportamento oscila (HistGradientBoosting: 0,69; 0,81; 0,70; 0,72; 0,67). O F1-Score não cai de forma limpa porque a proporção de positivos cresce com o horizonte (de 2,45% a 28,72%). A 1 mês os números são os melhores, mas a antecedência é curta demais para uso prático. A faixa de 3 a 6 meses é o melhor equilíbrio entre antecedência e acerto. A piora em 9 e 12 meses é **consistente com** a barreira de previsibilidade da primavera, hipótese não testada diretamente neste trabalho.
 
 5. **Importância dos Preditores (Feature Importance)**:
-   A análise de importância relativa (Gini Importance) na Random Forest revelou que as variáveis mais determinantes para prever o início de El Niño foram:
-   * O **Conteúdo de Calor Subsuperficial (`heat_content`)** e sua média móvel de 3 meses (`heat_content_roll3`);
-   * As anomalias das regiões **Niño 3.4** e **Niño 3**;
-   * As variáveis harmônicas de sazonalidade (`sin_month` e `cos_month`), capturando o ciclo anual de travamento de fase.
+   Na Random Forest (3 meses, Modelo 3) a importância está distribuída entre muitos atributos correlacionados, nenhum acima de 0,09. Os mais importantes foram `nino4_anom_roll3` (0,085), `nino34_anom_roll3`, `nino34_anom`, `nino4_anom` e `nino3_anom_lag3`. O calor subsuperficial aparece com defasagem de 6 meses (`heat_content_lag6`, 8ª posição). Na importância por permutação do HistGradientBoosting, `heat_content_lag6` empata na primeira posição. O ranking de importâncias é uma evidência fraca, pois atributos correlacionados dividem a importância.
+
+6. **Limitações da Avaliação**:
+   * No teste, os 9 meses positivos a 3 meses correspondem a apenas **três inícios de episódio** (março/2015, outubro/2018 e julho/2023). O Recall de 88,9% significa 8 de 9 meses.
+   * O Modelo 3 aprende com cerca de 10 inícios de episódio e o Modelo 2 com 19.
+   * Não houve ajuste de hiperparâmetros, conjunto de validação separado nem repetição com outras sementes.
+   * As séries são médias regionais, não campos espaciais.
 
 ---
 
 ## 6. Considerações Finais
 
-Este projeto conduziu um ciclo rigoroso de Machine Learning sobre 75 anos de observações climáticas do Pacífico equatorial, respondendo afirmativamente à questão de pesquisa: **é possível prever o início de episódios de El Niño com 3 a 6 meses de antecedência utilizando modelos de Machine Learning supervisionado.**
+Este projeto conduziu um ciclo rigoroso de Machine Learning sobre 75 anos de observações climáticas do Pacífico equatorial, respondendo à questão de pesquisa: **é possível prever o início de episódios de El Niño com 3 a 6 meses de antecedência, com desempenho acima do acaso (ROC-AUC de 0,70 a 0,82), utilizando Machine Learning supervisionado, embora com muitos alarmes falsos e com evidência baseada em apenas três episódios de teste.**
 
 As principais contribuições deste estudo incluem:
-1. A formulação de um pipeline reprodutível, auditável e estritamente cronológico, prevenindo qualquer vazamento de dados;
-2. A confirmação empírica de que dados de conteúdo de calor subsuperficial superam o benefício de séries históricas mais extensas compostas exclusivamente por variáveis de superfície;
+1. A formulação de um pipeline reprodutível, auditável e estritamente cronológico, com cuidados explícitos contra vazamento de dados;
+2. A constatação, por meio de um experimento de controle, de que os anos adicionais de dados de superfície não melhoraram o desempenho e de que OLR e calor subsuperficial trazem um ganho modesto, restrito a 3 meses e aos modelos não lineares;
 3. A comparação de múltiplos algoritmos sob métricas adequadas a eventos raros, fornecendo tanto um modelo de alta sensibilidade para alerta precoce (Regressão Logística, Recall 88,9%) quanto um modelo de alta precisão operacional (HistGradientBoosting, ROC-AUC 0,810).
 
 Como trabalhos futuros, recomenda-se investigar técnicas de calibração de probabilidades (Platt scaling), o emprego de modelos de *Deep Learning* orientados a grafos ou redes neurais convolucionais sobre campos espaciais contínuos de TSM (OISST/ERA5), e a predição da intensidade contínua das anomalias via regressão.
