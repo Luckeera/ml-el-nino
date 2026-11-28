@@ -40,7 +40,7 @@ O enunciado diz que a estrutura do Colab é fornecida por ela. Não consegui abr
 | Fase CRISP-DM | Seções do nosso notebook | O que contém |
 |---|---|---|
 | Compreensão do Negócio | 1.1 a 1.5 | Contexto, problema, objetivo, tipo de aprendizado e critérios de sucesso |
-| Compreensão dos Dados | 2.1 a 2.7 | Fontes, importações, leitura e limpeza, dicionário, EDA, ausentes, séries, correlação |
+| Compreensão dos Dados | 2.1 a 2.7 | Fontes, importações, leitura e limpeza, dicionário, EDA, ausentes, séries, correlação, duplicados e checklist |
 | Preparação dos Dados | 3.1 a 3.4 | Rótulo do El Niño, alvos por horizonte, atributos, divisão treino/teste |
 | Modelagem | 4 e 4.1 | Os 5 algoritmos e o treino dos experimentos |
 | Avaliação | 5.1 a 5.6 | Tabela de desempenho, controle, degradação, matrizes de confusão, ROC, importância e limitações |
