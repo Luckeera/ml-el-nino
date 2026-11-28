@@ -54,19 +54,21 @@ regra usada para definir o fenômeno.
 .
 ├── README.md
 ├── TASK.md
-├── aulas/
-│   ├── Lab01/
-│   ├── Lab02/
-│   └── credit_data.csv
+├── final-task/                  # enunciado e instruções da professora
+├── aulas/                       # materiais de aula (Lab01, Lab02)
 ├── docs/
 │   ├── METODOLOGIA.md
-│   └── ROTEIRO_NOTEBOOK.md
+│   ├── ROTEIRO_NOTEBOOK.md
+│   ├── ARTIGO_SBC.md
+│   └── APRESENTACAO_SLIDES.md   # conteúdo de cada slide
+├── apresentacao/
+│   ├── FALAS_APRESENTACAO.md    # falas de cada integrante
+│   ├── 00_Divisao_da_Apresentacao.pdf
+│   └── guias/Guia_<Nome>.pdf    # guia de estudo de cada integrante
+├── Relatorio_Consolidado_Trabalho_Final_ML.(html|pdf)
 └── src/
     ├── Atividade_01_CRISP_DM.ipynb
-    └── data/
-        └── enso/
-            ├── README.md
-            └── raw/
+    └── data/enso/raw/
 ```
 
 Os notebooks existentes em `aulas/` (`Lab01` e `Lab02`) são materiais de aula e foram
@@ -80,6 +82,8 @@ usados como referência. O notebook da fase inicial do projeto está disponível
   treinamento e avaliação.
 - [Roteiro do notebook](docs/ROTEIRO_NOTEBOOK.md): estrutura narrativa da
   atividade acadêmica.
+- [Artigo SBC](docs/ARTIGO_SBC.md) e [conteúdo dos slides](docs/APRESENTACAO_SLIDES.md).
+- [Falas e guias de estudo](apresentacao/): roteiro de cada integrante da equipe.
 - [Catálogo dos dados](src/data/enso/README.md): arquivos, cobertura,
   fontes oficiais e valores ausentes.
 
@@ -94,6 +98,9 @@ usados como referência. O notebook da fase inicial do projeto está disponível
 - [x] Notebook da Fase Inicial (CRISP-DM 1 e 2) estruturado e documentado.
 - [x] Variável-alvo e horizontes gerados (Fase 3 – Preparação dos Dados).
 - [x] Modelos treinados e comparados (Fase 4 e 5 – Modelagem e Avaliação).
+- [x] Experimento de controle (Modelo 2 comum, 1979–2009) e seção de limitações.
+- [x] Artigo SBC, conteúdo dos slides, falas e guias de estudo por integrante.
+- [ ] Arquivo final dos slides (PPTX ou PDF) para envio.
 
 ## Fontes principais
 

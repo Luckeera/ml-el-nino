@@ -1,7 +1,7 @@
 # Conteúdo dos Slides da Apresentação (10 minutos) — Trabalho Final de Machine Learning
 
 **Projeto:** Previsão de Início de Episódios de El Niño via Machine Learning (CRISP-DM)
-**Tempo planejado:** 9:15 (limite da professora: 10:00)
+**Tempo planejado:** 9:30 (limite da professora: 10:00)
 **Falas completas e guias de estudo:** pasta [`apresentacao/`](../apresentacao/) (`FALAS_APRESENTACAO.md` e `guias/`).
 
 Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `apresentacao/FALAS_APRESENTACAO.md`, para existir uma única versão do roteiro.
@@ -13,8 +13,8 @@ Este arquivo descreve **o que aparece em cada slide**. O texto falado fica em `a
 | 1 | Lucas | 1 e 2 | 0:00 | 1:45 |
 | 2 | Cássio | 3 | 1:45 | 2:00 |
 | 3 | Caio | 4 | 3:45 | 2:00 |
-| 4 | Eden | 5 e primeira metade do 6 | 5:45 | 1:45 |
-| 5 | Beatriz | segunda metade do 6 e 7 | 7:30 | 1:45 |
+| 4 | Eden | 5 e primeira metade do 6 | 5:45 | 2:00 |
+| 5 | Beatriz | segunda metade do 6 e 7 | 7:45 | 1:45 |
 
 ---
 

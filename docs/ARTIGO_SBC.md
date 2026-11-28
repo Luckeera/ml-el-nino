@@ -152,12 +152,12 @@ A Tabela 1 sintetiza o desempenho dos algoritmos para o horizonte de 3 meses (an
    | Gaussian Naive Bayes | 0,515 | 0,664 | 0,706 |
    | Regressão Logística | 0,801 | 0,848 | 0,817 |
 
-   * **Os anos antigos não ajudaram.** Treinar só a partir de 1979 melhorou todos os algoritmos, de M2 (1951) para M2 comum (1979). Uma explicação plausível, não testada, é a diferença de qualidade dos dados anteriores à era dos satélites.
+   * **Os anos antigos não ajudaram.** Treinar só a partir de 1979 aumentou o ROC-AUC de todos os algoritmos, de M2 (1951) para M2 comum (1979). Uma explicação plausível, não testada, é a diferença de qualidade dos dados anteriores à era dos satélites.
    * **OLR e calor deram um ganho modesto.** De M2 comum para M3, o ROC-AUC sobe 0,074 (HistGradientBoosting), 0,026 (Random Forest) e 0,042 (Naive Bayes), mas cai 0,031 na Regressão Logística. A 6 meses não há ganho claro (HistGradientBoosting: 0,699 para 0,696).
    * Em 9 e 12 meses o Modelo 2 de 1951 foi melhor que o Modelo 3 (ex.: HistGradientBoosting a 12 meses, F1 0,495 contra 0,378).
 
 3. **Especialização dos Algoritmos**:
-   * **Regressão Logística como Sistema de Alerta Máximo**: Com ponderação de classes, a Regressão Logística atingiu **88,9% de Recall a 3 meses** (capturou 8 de 9 episódios reais no conjunto de teste cego) e **83,3% a 6 meses**. É o modelo ideal para defesa civil e gestão de risco onde o custo de não prever um evento (falso negativo) é crítico.
+   * **Regressão Logística como Sistema de Alerta Máximo**: Com ponderação de classes, a Regressão Logística atingiu **88,9% de Recall a 3 meses** (capturou 8 de 9 meses positivos no conjunto de teste cego, que correspondem a 3 episódios) e **83,3% a 6 meses**. É o modelo ideal para defesa civil e gestão de risco onde o custo de não prever um evento (falso negativo) é crítico.
    * **HistGradientBoosting como Previsor Equilibrado**: Demonstrou a maior precisão (31,2%) e acurácia balanceada sólida (74,7%), minimizando alarmes falsos operacionais.
 
 4. **Degradação com a Antecedência**:
