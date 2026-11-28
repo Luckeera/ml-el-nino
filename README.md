@@ -60,8 +60,10 @@ regra usada para definir o fenômeno.
 │   ├── METODOLOGIA.md
 │   ├── ROTEIRO_NOTEBOOK.md
 │   ├── ARTIGO_SBC.md
-│   └── APRESENTACAO_SLIDES.md   # conteúdo de cada slide
+│   ├── APRESENTACAO_SLIDES.md   # conteúdo de cada slide
+│   └── COMO_RODAR_NO_COLAB.md
 ├── apresentacao/
+│   ├── Apresentacao_El_Nino.pptx # slides (PDF ao lado)
 │   ├── FALAS_APRESENTACAO.md    # falas de cada integrante
 │   ├── 00_Divisao_da_Apresentacao.pdf
 │   └── guias/Guia_<Nome>.pdf    # guia de estudo de cada integrante
@@ -74,6 +76,11 @@ regra usada para definir o fenômeno.
 Os notebooks existentes em `aulas/` (`Lab01` e `Lab02`) são materiais de aula e foram
 usados como referência. O notebook da fase inicial do projeto está disponível em
 `src/Atividade_01_CRISP_DM.ipynb`.
+
+## Como executar
+
+- **Google Colab:** veja [`docs/COMO_RODAR_NO_COLAB.md`](docs/COMO_RODAR_NO_COLAB.md). O notebook clona o repositório e acha os dados sozinho.
+- **Local:** `pip install pandas numpy scikit-learn seaborn matplotlib jupyter` e execute `src/Atividade_01_CRISP_DM.ipynb` a partir da raiz do projeto.
 
 ## Documentação
 
@@ -100,7 +107,8 @@ usados como referência. O notebook da fase inicial do projeto está disponível
 - [x] Modelos treinados e comparados (Fase 4 e 5 – Modelagem e Avaliação).
 - [x] Experimento de controle (Modelo 2 comum, 1979–2009) e seção de limitações.
 - [x] Artigo SBC, conteúdo dos slides, falas e guias de estudo por integrante.
-- [ ] Arquivo final dos slides (PPTX ou PDF) para envio.
+- [x] Slides em PPTX e PDF (`apresentacao/`).
+- [x] Notebook organizado, comentado e pronto para o Google Colab.
 
 ## Fontes principais
 
